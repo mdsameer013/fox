@@ -1,0 +1,53 @@
+name: fokux
+description: A fitness tracking app with workouts, progress, and streaks.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  lottie: ^3.1.0
+  shared_preferences: ^2.2.2
+  table_calendar: ^3.0.9
+  fl_chart: ^0.68.0
+
+  firebase_core: ^2.25.0
+  firebase_auth: ^4.0.0
+  cloud_firestore: ^4.15.8
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: SKQuadratica
+      fonts:
+        - asset: assets/fonts/SK-Quadratics-Bold.ttf
+
+  assets:
+    - assets/images/   # ✅ ADDED THIS LINE ONLY
+    - assets/images/home_bg.jpeg
+    - assets/animations/login.json
+    - assets/animations/message.json
+    - assets/animations/cat.json
+    - assets/animations/splash.json
+    - assets/animations/OTPV.json
+    - assets/animations/Profile_ani.json
+    - assets/animations/dumbell.json
+    - assets/animations/loading.json
+    - assets/animations/user_walking.json
+    - assets/images/goku.jpeg
+    - assets/animations/wrong.json
+    - assets/animations/rocket.json
